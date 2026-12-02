@@ -2,7 +2,7 @@
 
 Two samples were collected from the Manjaro Third-Party Software forum on September 21, 2026, one from the front page of the forum and one specifically regarding software related to the AppImage tag. Within these samples, how frequently are specific problem states reported among users and what is the most reported problem? Named entities from each original topic are listed alongside their reported problem states to identify recurring issues. Section one identifies the entities and problem states in the first sample and groups the entities according to their associated problem. Section two identifies the entities and problem states in the second sample. Section three groups the named entities from the second sample according to their associated problem states.
 
-*Reply counts register discussion activity and may serve as provisional indicators of user interest or support demand. They do not independently establish the frequency, severity, or technical significance of reported problems. The priorities identified in this analysis are therefore candidates for further investigation, not recommendations for resource allocation. Engineering expertise and operational evidence are required to assess their significance and determine appropriate responses.*
+>*Reply counts register discussion activity and may serve as provisional indicators of user interest or support demand. They do not independently establish the frequency, severity, or technical significance of reported problems. The priorities identified in this analysis are therefore candidates for further investigation, not recommendations for resource allocation. Engineering expertise and operational evidence are required to assess their significance and determine appropriate responses.*
 
 ---
 
